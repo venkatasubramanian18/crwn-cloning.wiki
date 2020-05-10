@@ -7,3 +7,6 @@ git status
 For adding the created files
 git add -A
 git commit -m "created project with homepage""
+
+To add a redux:
+yarn add redux redux-logger react-redux
